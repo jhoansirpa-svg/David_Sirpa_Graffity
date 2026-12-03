@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackbook Digital | Archivo de Arte Urbano</title>
+  <link rel="stylesheet" href="assets/css/estilos.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">BLACKBOOK DIGITAL</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Blackbook</a></li>
+          <li><a href="pages/radar.html">Radar de Calle</a></li>
+          <li><a href="pages/tienda.html">Tienda Urbana</a></li>
+          <li><a href="pages/comunidad.html">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">El Manifiesto · La Paz y El Alto</span>
+        <h1>INMORTALIZANDO EL ARTE QUE LA CALLE BORRA</h1>
+        <p>Galería colaborativa y mapa georreferenciado para archivar, legitimar y rescatar murales, graffitis y stickers antes de que desaparezcan.</p>
+        <div class="hero-actions">
+          <a href="pages/radar.html" class="btn btn-primary">Abrir Radar de Calle</a>
+          <a href="#catalogo" class="btn btn-outline">Explorar Blackbook</a>
+        </div>
+      </div>
+      <figure class="card-media">
+  <img src="assets/images/mural_3.jpg" alt="Mural Resistencia en Sopocachi por Mateo Vargas">
+</figure>
+    </section>
+
+    <section id="catalogo">
+      <h2>Archivo Blackbook</h2>
+      <div class="toolbar">
+        <input type="search" id="buscador" placeholder="Buscar por obra, artista o técnica...">
+        <select id="filtro-zona" aria-label="Filtrar por zona">
+          <option value="todas">Todas las zonas</option>
+          <option value="Sopocachi">Sopocachi</option>
+          <option value="Centro">Centro</option>
+          <option value="El Alto">El Alto</option>
+        </select>
+        <select id="filtro-tipo" aria-label="Filtrar por tipo">
+          <option value="todos">Todos los tipos</option>
+          <option value="Mural">Mural / Graffiti</option>
+          <option value="Sticker">Sticker</option>
+        </select>
+      </div>
+      <div id="lista-obras" class="galeria-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Blackbook Digital · Proyecto Taller de Diseño Digital · La Paz, Bolivia</p>
+  </footer>
+</body>
+</html>

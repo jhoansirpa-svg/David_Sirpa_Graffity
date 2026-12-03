@@ -1,0 +1,60 @@
+{
+  "productos": [
+    {
+      "id": "pack-resistencia-x5",
+      "titulo": "Pack Stickers \"Resistencia Urbana\" x5",
+      "imagen": "stikers_1.jpg",
+      "artista": "Mateo Vargas",
+      "categoria": "Packs",
+      "precioBs": 25,
+      "zonaEntrega": "Sopocachi / Centro",
+      "descripcion": "5 stickers troquelados en vinilo impermeable."
+    },
+    {
+      "id": "fanzine-calles-vol1",
+      "titulo": "Fanzine \"Calles de La Paz\" Vol. 1",
+      "imagen": "stikers_2.jpg",
+      "artista": "Aramila",
+      "categoria": "Fanzines",
+      "precioBs": 35,
+      "zonaEntrega": "Pérez Velasco / San Pedro",
+      "descripcion": "Edición independiente de 24 páginas en risografía."
+    },
+    {
+      "id": "print-gato-andino",
+      "titulo": "Print A4 \"Gato Andino\" Serigrafía",
+      "imagen": "stikers_3.jpg",
+      "artista": "Aramila",
+      "categoria": "Prints",
+      "precioBs": 45,
+      "zonaEntrega": "Sopocachi",
+      "descripcion": "Impresión manual a dos tintas en papel de 250g."
+    },
+    {
+      "id": "sticker-illimani",
+      "titulo": "Sticker Individual \"Illimani Gótico\"",
+      "imagen": "stikers_4.jpg",
+      "artista": "Mateo Vargas",
+      "categoria": "Stickers",
+      "precioBs": 5,
+      "zonaEntrega": "El Alto (La Ceja) / Centro",
+      "descripcion": "Vinilo mate resistente a la lluvia y sol."
+    }
+  ],
+  "tradeos": [
+    {
+      "id": "tradeo-1",
+      "artista": "Mateo Vargas",
+      "busca": "Stickers de serigrafía o fanzines de graffiti",
+      "ofrece": "Pack Stickers \"Resistencia\" x5",
+      "puntoEncuentro": "Plaza Abaroa (Sopocachi)"
+    },
+    {
+      "id": "tradeo-2",
+      "artista": "Aramila",
+      "busca": "Fanzines de fotografía urbana paceña",
+      "ofrece": "Fanzine \"Calles de La Paz\" Vol. 1",
+      "puntoEncuentro": "Pasarela Pérez Velasco"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Urbana | Blackbook Digital</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <script src="../assets/js/tienda.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">BLACKBOOK DIGITAL</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Blackbook</a></li>
+          <li><a href="radar.html">Radar de Calle</a></li>
+          <li><a href="tienda.html" class="active">Tienda Urbana</a></li>
+          <li><a href="comunidad.html">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <span class="eyebrow">100% apoyo directo al creador local</span>
+      <h1>Tienda Urbana y Zona de Tradeo</h1>
+      <p class="text-muted">Compra stickers, fanzines y prints directamente de los artistas de La Paz y El Alto, o propone un intercambio.</p>
+    </section>
+
+    <div class="toolbar">
+      <input type="search" id="buscador-tienda" placeholder="Buscar stickers, fanzines o artistas...">
+      <select id="filtro-categoria" aria-label="Filtrar por categoría">
+        <option value="todos">Todas las categorías</option>
+        <option value="Stickers">Stickers</option>
+        <option value="Packs">Packs de stickers</option>
+        <option value="Fanzines">Fanzines</option>
+        <option value="Prints">Prints</option>
+      </select>
+    </div>
+
+    <section class="detalle-grid">
+      <div>
+        <h2>Comprar Impresos</h2>
+        <div id="lista-productos" class="galeria-grid" style="margin-top: 1rem;"></div>
+
+        <h2 style="margin-top: 3rem;">Zona de Tradeo (Intercambios)</h2>
+        <div id="lista-tradeos" class="galeria-grid" style="margin-top: 1rem;"></div>
+      </div>
+
+      <aside class="ficha-box">
+        <h2>Lista de Compra (<span id="carrito-contador">0</span>)</h2>
+        <div id="carrito-items">
+          <p class="text-muted">Tu lista de compra está vacía.</p>
+        </div>
+        <hr>
+        <div class="carrito-fila">
+          <strong>Total a coordinar:</strong>
+          <strong id="carrito-total">Bs. 0.00</strong>
+        </div>
+        <button type="button" id="btn-confirmar-compra" class="btn btn-primary">
+          Confirmar y Coordinar por WhatsApp
+        </button>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Blackbook Digital · Proyecto Taller de Diseño Digital · La Paz, Bolivia</p>
+  </footer>
+</body>
+</html>

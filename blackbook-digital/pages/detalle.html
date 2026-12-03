@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de la Obra | Blackbook Digital</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <script src="../assets/js/detalle.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">BLACKBOOK DIGITAL</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Blackbook</a></li>
+          <li><a href="radar.html">Radar de Calle</a></li>
+          <li><a href="tienda.html">Tienda Urbana</a></li>
+          <li><a href="comunidad.html">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p id="estado-carga">Cargando ficha de la obra...</p>
+
+    <article id="detalle-obra" class="detalle-grid" hidden>
+      <div>
+        <figure id="obra-imagen" class="card-media" style="aspect-ratio: 16 / 10;">
+          <figcaption>Fotografía principal de la obra</figcaption>
+        </figure>
+        <h2 style="margin-top: 1.5rem;">El proceso (Antes, Durante, Después)</h2>
+        <div id="obra-proceso" class="proceso-grid"></div>
+      </div>
+
+      <aside class="ficha-box">
+        <span id="obra-estado" class="badge" style="align-self: flex-start;"></span>
+        <h1 id="obra-titulo"></h1>
+        <p id="obra-descripcion"></p>
+        <hr>
+        <p><strong>Artista:</strong> <span id="obra-artista"></span></p>
+        <p><strong>Técnica:</strong> <span id="obra-tecnica"></span></p>
+        <p><strong>Ubicación:</strong> <span id="obra-ubicacion"></span></p>
+        <p><strong>Registro:</strong> <time id="obra-fecha"></time></p>
+        <a href="radar.html" class="btn btn-primary">Ver en Radar de Calle</a>
+        <a href="tienda.html" class="btn btn-outline">Apoyar al artista en Tienda</a>
+      </aside>
+    </article>
+  </main>
+</body>
+</html>

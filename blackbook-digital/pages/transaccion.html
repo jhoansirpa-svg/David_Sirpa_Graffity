@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proceso de Pago y Coordinación | Blackbook Digital</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <script src="../assets/js/transaccion.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">BLACKBOOK DIGITAL</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Blackbook</a></li>
+          <li><a href="radar.html">Radar de Calle</a></li>
+          <li><a href="tienda.html" class="active">Tienda Urbana</a></li>
+          <li><a href="comunidad.html">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="margin-bottom: 1.5rem;">
+      <span class="eyebrow">Tienda Urbana · Checkout Directo</span>
+      <h1>Proceso de Pago y Coordinación</h1>
+      <p class="text-muted">Tu compra apoya al 100% a los artistas de La Paz y El Alto. Blackbook Digital no cobra comisiones.</p>
+    </section>
+
+    <section class="detalle-grid">
+      <!-- Columna izquierda: Formulario de coordinación y método de pago -->
+      <article class="ficha-box">
+        <form id="form-transaccion" class="form-stack">
+          <fieldset class="form-fieldset">
+            <legend><h2>1. Datos de Coordinación y Entrega</h2></legend>
+
+            <label>Nombre de usuario
+              <input type="text" id="tx-nombre" placeholder="Ej. Mateo Vargas" required>
+            </label>
+
+            <label>Número de contacto (WhatsApp)
+              <input type="tel" id="tx-telefono" placeholder="Ej. 76543210" required>
+            </label>
+
+            <label>Zonas de Encuentro / Entrega de Preferencia
+              <input type="text" id="tx-zona" placeholder="Ej. Sopocachi, San Pedro, El Alto - La Ceja" required>
+            </label>
+
+            <label>Detalles o Notas para la entrega
+              <textarea id="tx-notas" rows="3" placeholder="Ej. Prefiero el encuentro en la plaza Abaroa por la tarde."></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset class="form-fieldset">
+            <legend><h2>2. Método de Pago Directo</h2></legend>
+
+            <label class="radio-card">
+              <input type="radio" name="metodo-pago" value="Pago Móvil / QR" checked>
+              <div>
+                <strong>Pago Móvil / QR</strong>
+                <p class="text-muted">Transferencia directa al QR del artista sin intermediarios.</p>
+              </div>
+            </label>
+
+            <label class="radio-card">
+              <input type="radio" name="metodo-pago" value="Efectivo al momento del encuentro">
+              <div>
+                <strong>Efectivo al momento del encuentro</strong>
+                <p class="text-muted">Pagas directamente cuando recoges tu pedido o realizas el tradeo.</p>
+              </div>
+            </label>
+          </fieldset>
+
+          <p id="tx-mensaje" class="tx-mensaje" hidden></p>
+
+          <div class="hero-actions">
+            <button type="submit" class="btn btn-primary" style="flex: 1;">Confirmar Transacción</button>
+            <a href="tienda.html" class="btn btn-outline">Volver a la tienda</a>
+          </div>
+        </form>
+      </article>
+
+      <!-- Columna derecha: Resumen e Historial -->
+      <aside class="transaccion-sidebar">
+        <section class="ficha-box">
+          <h2>Resumen de la Transacción</h2>
+          <div id="resumen-lista">
+            <p class="text-muted">Cargando productos...</p>
+          </div>
+          <hr>
+          <div class="carrito-fila">
+            <strong>Total</strong>
+            <strong id="resumen-total">Bs. 0.00</strong>
+          </div>
+        </section>
+
+        <section class="ficha-box">
+          <h2>Historial</h2>
+          <div id="historial-lista" class="historial-stack">
+            <p class="text-muted">Aún no tienes transacciones registradas.</p>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Blackbook Digital · Proyecto Taller de Diseño Digital · La Paz, Bolivia</p>
+  </footer>
+</body>
+</html>

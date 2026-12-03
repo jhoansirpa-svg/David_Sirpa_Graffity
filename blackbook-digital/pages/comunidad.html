@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comunidad y Artistas | Blackbook Digital</title>
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">BLACKBOOK DIGITAL</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Blackbook</a></li>
+          <li><a href="radar.html">Radar de Calle</a></li>
+          <li><a href="tienda.html">Tienda Urbana</a></li>
+          <li><a href="comunidad.html" class="active">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <span class="eyebrow">Red de creadores · La Paz y El Alto</span>
+      <h1>Comunidad y Artistas</h1>
+      <p class="text-muted">Conoce a los creadores urbanos, crea tu portafolio digital o reporta el estado de una obra en la calle.</p>
+    </section>
+
+    <!-- Perfil destacado -->
+    <section class="ficha-box" style="margin-block: 2rem;">
+      <span class="eyebrow">Artista destacado del mes</span>
+      <h2>Mateo Vargas (@mateo_design)</h2>
+      <p class="text-muted">Ilustrador urbano y diseñador de stickers enfocado en la memoria gráfica de Sopocachi y El Alto.</p>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <strong>14</strong>
+          <span>Obras archivadas</span>
+        </div>
+        <div class="stat-item">
+          <strong>6</strong>
+          <span>Zonas mapeadas</span>
+        </div>
+        <div class="stat-item">
+          <strong>28</strong>
+          <span>Tradeos completados</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="../index.html#catalogo" class="btn btn-primary">Ver sus obras</a>
+        <a href="tienda.html" class="btn btn-outline">Visitar su tienda</a>
+      </div>
+    </section>
+
+    <!-- Soporte y Registro (2 columnas en escritorio) -->
+    <section class="detalle-grid">
+      <article class="ficha-box">
+        <h2>Crear portafolio de artista</h2>
+        <p class="text-muted">Registra tu seudónimo para subir murales, stickers y habilitar tu zona de tradeo.</p>
+        <form class="form-stack" onsubmit="event.preventDefault(); alert('Portafolio creado en modo borrador.'); this.reset();">
+          <label>Nombre o Seudónimo
+            <input type="text" placeholder="Ej. Mateo Vargas" required>
+          </label>
+          <label>Correo electrónico
+            <input type="email" placeholder="artista@correo.com" required>
+          </label>
+          <label>Disciplina principal
+            <select>
+              <option>Muralismo / Stencil</option>
+              <option>Graffiti / Wildstyle</option>
+              <option>Stickers / Paste-up</option>
+              <option>Fanzines / Serigrafía</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Crear cuenta y portafolio</button>
+        </form>
+      </article>
+
+      <article class="ficha-box">
+        <h2>Reportar contenido o estado de muro</h2>
+        <p class="text-muted">Ayúdanos a mantener el archivo actualizado si una obra fue borrada o dañada.</p>
+        <form class="form-stack" onsubmit="event.preventDefault(); alert('Reporte enviado para verificación.'); this.reset();">
+          <label>Nombre de la obra o ubicación
+            <input type="text" placeholder="Ej. Mural Resistencia - Sopocachi" required>
+          </label>
+          <label>Motivo del reporte
+            <select>
+              <option>La obra fue borrada / repintada</option>
+              <option>Ubicación incorrecta en el mapa</option>
+              <option>Error en el crédito del artista</option>
+            </select>
+          </label>
+          <label>Detalles adicionales
+            <textarea rows="3" placeholder="Describe brevemente lo ocurrido..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-outline">Enviar reporte</button>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Blackbook Digital · Proyecto Taller de Diseño Digital · La Paz, Bolivia</p>
+  </footer>
+</body>
+</html>

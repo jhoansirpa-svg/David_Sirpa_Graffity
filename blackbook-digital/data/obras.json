@@ -1,0 +1,71 @@
+{
+  "obras": [
+    {
+      "id": "mural-resistencia",
+      "titulo": "Mural Resistencia",
+      "imagen": "mural_3.jpg",
+      "artista": "Mateo Vargas",
+      "usuario": "@mateo_design",
+      "tipo": "Mural",
+      "tecnica": "Pintura mural y stencil",
+      "zona": "Sopocachi",
+      "ubicacion": "Av. Ecuador esq. Belisario Salinas, La Paz",
+      "anio": 2026,
+      "fecha": "2026-10-15",
+      "estado": "Activo",
+      "lat": -16.5115,
+      "lng": -68.1268,
+      "descripcion": "Intervención de gran formato que rescata la memoria visual paceña combinando stencil y aerosol.",
+      "proceso": [
+      {
+        "texto": "Muro vacío (Jul 2026)",
+         "imagen": "papel_1.jpg"
+      },
+      {
+         "texto": "Bocetado nocturno (Ago 2026)",
+         "imagen": "papel_2.jpg"
+      },
+      {
+        "texto": "Resultado final (Oct 2026)",
+        "imagen": "papel_3.jpg"
+      }
+      ]
+    },
+    {
+      "id": "sticker-gato-andino",
+      "titulo": "Gato Andino Urbano",
+      "imagen": "mural_2.jpg",
+      "artista": "Aramila",
+      "usuario": "@aramila_art",
+      "tipo": "Sticker",
+      "tecnica": "Serigrafía en vinilo adhesivo",
+      "zona": "Centro",
+      "ubicacion": "Pasarela Pérez Velasco, La Paz",
+      "anio": 2026,
+      "fecha": "2026-09-20",
+      "estado": "Activo",
+      "lat": -16.4956,
+      "lng": -68.1372,
+      "descripcion": "Serie de stickers impresos manualmente en vinilo resistente al clima de altura.",
+      "proceso": ["Boceto en tinta", "Impresión serigráfica", "Pegado en calle"]
+    },
+    {
+      "id": "graffiti-libertad",
+      "titulo": "Wildstyle Libertad",
+      "imagen": "mural_1.jpg",
+      "artista": "Graff Paceño",
+      "usuario": "@graff_lpz",
+      "tipo": "Mural",
+      "tecnica": "Aerosol (Wildstyle)",
+      "zona": "El Alto",
+      "ubicacion": "Av. 6 de Marzo, La Ceja, El Alto",
+      "anio": 2025,
+      "fecha": "2025-11-10",
+      "estado": "Borrado",
+      "lat": -16.5048,
+      "lng": -68.1631,
+      "descripcion": "Pieza tipográfica de graffiti clásico documentada antes de la repintada municipal.",
+      "proceso": ["Fondeado de muro", "Trazado de letras", "Registro final archivado"]
+    }
+  ]
+}

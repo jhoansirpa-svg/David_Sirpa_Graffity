@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar de Calle | Blackbook Digital</title>
+  <!-- CSS de Leaflet (OpenStreetMap) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <!-- JS de Leaflet y lógica del Radar -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="../assets/js/radar.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">BLACKBOOK DIGITAL</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Blackbook</a></li>
+          <li><a href="radar.html" class="active">Radar de Calle</a></li>
+          <li><a href="tienda.html">Tienda Urbana</a></li>
+          <li><a href="comunidad.html">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="radar-layout">
+    <aside class="radar-sidebar">
+      <div>
+        <h1>Radar de Calle</h1>
+        <p class="text-muted">Obras georreferenciadas en La Paz y El Alto.</p>
+      </div>
+
+      <div class="toolbar" style="margin-block: 0;">
+        <input type="search" id="buscador" placeholder="Buscar obra, artista o técnica...">
+        <select id="filtro-zona" aria-label="Filtrar por zona">
+          <option value="todas">Todas las zonas</option>
+          <option value="Sopocachi">Sopocachi</option>
+          <option value="Centro">Centro</option>
+          <option value="El Alto">El Alto</option>
+        </select>
+      </div>
+
+      <div id="lista-obras" class="radar-lista">
+        <p class="text-muted">Cargando mapa y obras...</p>
+      </div>
+    </aside>
+
+    <!-- Contenedor dominante del mapa interactivo -->
+    <section class="radar-mapa-wrapper" aria-label="Mapa interactivo de OpenStreetMap">
+      <div id="mapa-radar"></div>
+    </section>
+  </main>
+</body>
+</html>
