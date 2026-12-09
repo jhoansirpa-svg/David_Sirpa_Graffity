@@ -15,6 +15,28 @@ function inicializarMapa() {
   // Grupo para limpiar y actualizar marcadores al filtrar
   capaMarcadores = L.layerGroup().addTo(mapa);
 }
+// Crea un pin personalizado según el tipo de obra y su estado
+function crearIconoPersonalizado(tipo, estado) {
+  const esSticker = tipo === "Sticker";
+  const esBorrado = estado === "Borrado";
+
+  let claseTipo = esSticker ? "pin-sticker" : "pin-mural";
+  if (esBorrado) claseTipo = "pin-borrado";
+
+  // Ícono SVG minimalista: lata de spray para murales, rayo/estrella para stickers
+  const iconoSVG = esSticker
+    ? `<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>`
+    : `<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M7 9h10v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9zm2-4h6v3H9V5zm2-3h2v2h-2V2z"/></svg>`;
+
+  return L.divIcon({
+    className: "custom-pin-wrapper",
+    html: `<div class="custom-pin ${claseTipo}">${iconoSVG}</div>`,
+    iconSize: [34, 34],
+    iconAnchor: [17, 34],
+    popupAnchor: [0, -34]
+  });
+}
+
 
 async function cargarRadar() {
   inicializarMapa();
@@ -46,7 +68,9 @@ function renderizarRadar(lista) {
     const claseEstado = obra.estado === "Activo" ? "" : "borrado";
 
     // 1. Crear marcador en OpenStreetMap
-    const marcador = L.marker([obra.lat, obra.lng]).addTo(capaMarcadores);
+    const icono = crearIconoPersonalizado(obra.tipo, obra.estado);
+    const marcador = L.marker([obra.lat, obra.lng], { icon: icono }).addTo(capaMarcadores);
+
     marcador.bindPopup(`
       <div class="mapa-popup">
         <strong>${obra.titulo}</strong><br>
