@@ -71,7 +71,13 @@ function renderizarProductos(lista, contenedor) {
 function renderizarTradeos(tradeos, contenedor) {
   if (!contenedor) return;
   contenedor.innerHTML = "";
+
   for (const t of tradeos) {
+    const mensaje = encodeURIComponent(
+      `Hola ${t.artista}, vi tu publicación en Blackbook Digital y me interesa coordinar el tradeo por: ${t.ofrece}.`
+    );
+    const urlWsp = `https://wa.me/${t.whatsapp}?text=${mensaje}`;
+
     const art = document.createElement("article");
     art.className = "ficha-box";
     art.innerHTML = `
@@ -79,7 +85,9 @@ function renderizarTradeos(tradeos, contenedor) {
       <p><strong>Busca:</strong> ${t.busca}</p>
       <p><strong>Ofrece:</strong> ${t.ofrece}</p>
       <p class="text-muted"><strong>Punto de encuentro:</strong> ${t.puntoEncuentro}</p>
-      <button type="button" class="btn btn-outline" onclick="alert('Solicitud de tradeo enviada a ${t.artista}')">Coordinar Tradeo</button>
+      <a href="${urlWsp}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+        Coordinar Tradeo
+      </a>
     `;
     contenedor.appendChild(art);
   }
